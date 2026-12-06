@@ -1,3 +1,8 @@
+```text
+hrms / repository
+$ cat README.md
+```
+
 # Invoicing & HRMS Dashboard (GST Enhanced)
 
 A premium, modern Django-powered Invoicing Management System and HRMS Dashboard. The system supports full dynamic Indian GST calculation engine regulations, interactive reporting visualizations, and browser-side `localStorage` database operations for zero-session disruption.
